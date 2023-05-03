@@ -1,0 +1,8 @@
+.about{
+    padding-top: 60px;
+    padding-bottom: 140px;
+    background-color:black ;
+}
+.about button{ 
+    visibility: hidden;
+}

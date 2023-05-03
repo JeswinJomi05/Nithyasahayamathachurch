@@ -1,0 +1,8 @@
+.parent{
+    position: relative;
+}
+.navbar{
+    padding-top: 20px;
+    position: absolute;
+    z-index: 10;
+}

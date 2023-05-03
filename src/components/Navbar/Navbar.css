@@ -1,0 +1,110 @@
+.nav{
+  
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+    padding-left: 72%;
+    margin-top: -10px;
+  
+    width: 100%;
+    height: 60px;
+    
+}
+.nav ul{
+    padding: 0;
+    padding-right: 3rem;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    gap: 3rem;
+}
+.nav a{
+    color: inherit;
+    text-decoration: none;
+    font-family: Montserrat-Light;
+    font-size: 25px;
+
+}
+           
+.prayerbtn{
+    color: white;
+    border: none;
+  background-color: transparent;
+    font-family: Montserrat-Light;
+    font-size: 25px;
+}
+.nav-btn{
+    background: transparent;
+    border: none;
+    opacity: 0;
+}
+@media only screen and (max-width:1500px){
+    .nav-btn{
+        background: transparent;
+        visibility: visible;
+        border: none;
+        opacity: 1;
+
+    }
+     .navt{
+        background-color: #000000;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+       height: 100%;
+       width: 100%;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       transition: 1s;
+       transform: translateY(-100vh);
+       
+    }
+     .resp_nav{
+        transform: none;
+        
+    }
+    .nav-open{
+        display: flex;
+     position: absolute;
+        margin-top: -50px;
+        margin-left: 50px;
+    }
+}
+@media only screen and (max-width:700px){
+    .nav-btn{
+        background: transparent;
+        visibility: visible;
+        border: none;
+        opacity: 1;
+
+    }
+     .navt{
+        background-color: #000000;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+       height: 100%;
+       width: 100%;
+       display: flex;
+       align-items: center;
+       justify-content: center;
+       transition: 1s;
+       transform: translateY(-100vh);
+       
+    }
+     .resp_nav{
+        transform: none;
+        
+    }
+    .nav-open{
+        display: flex;
+     position: absolute;
+        margin-top: -60px;
+        margin-left: 20px;
+    }
+}

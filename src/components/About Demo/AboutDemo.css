@@ -1,0 +1,23 @@
+.aboutcon{
+    width: 50%;
+}
+.aboutdemo{
+    display: flex;
+    flex-direction: row;
+    background-color:#000;
+   
+}
+@media only screen and (max-width:700px){
+
+    .aboutcon{
+        width: 100%;
+    }
+    .aboutdemo{
+        justify-content: space-between;
+        align-items: center;
+        display: block;
+        flex-direction: column;
+        margin-bottom: -11px;
+    }
+    
+}

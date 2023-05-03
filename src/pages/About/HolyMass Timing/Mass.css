@@ -1,0 +1,36 @@
+.mass{
+    margin-top: 60px;
+    padding: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+    background-color: #00275E;
+    padding-left: 25px;
+    display: grid;
+    border: none;
+    border-radius: 20px;
+    place-items: center;
+    
+}
+.mass h1{
+    color: white;
+    font-size: 30px;
+    font-family: Montserrat-Light;
+}
+.mass li{
+    color: white;
+    font-size: 40px;
+    font-family: Montserrat-Regular;
+}
+@media only screen and (max-width:700px){
+    .mass{
+        margin-top: 0px;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    .mass h1{
+        font-size: 25px;
+    }
+    .mass li{
+        font-size: 30px;
+    }
+}

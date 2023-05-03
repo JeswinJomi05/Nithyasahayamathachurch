@@ -1,0 +1,254 @@
+.gradibo{
+ 
+  height: 7.4rem;
+  margin-top: 255px;
+  position: absolute;
+  
+  width:100%;
+  background-image: linear-gradient(180deg,transparent,#000000);
+ }
+ .text{
+  font-family:Montserrat-Light;
+    color: white;
+ }
+ .gradito{
+
+  height: 5rem;
+ 
+  position: relative;
+  
+  width:100%;
+  background-image: linear-gradient(180deg,#000000,transparent);
+ }
+.banner {
+    overflow: hidden;
+    position: relative;
+    height: 700px;
+    width: 100%;
+  }
+  
+  .bg {
+    opacity: 0.6;
+    position: absolute;
+    left: 0;
+    top: -300px;
+    width: 100%;
+    height: auto;
+  }
+  
+  .content {
+
+    position: relative;
+    padding-top: 140px;
+    height: 190px;
+    padding-left: 120px;
+    font-size: 30px;
+  }
+ 
+  .name{
+    font-family:Montserrat-Light;
+    font-weight: 100;
+  }
+  .location{
+    color: white;
+    font-family: Montserrat-Light;
+    font-weight: 50;
+    outline: none;
+    border: none;
+    font-size: 26px;
+    font-weight: 700;
+    border-radius: 30px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    background-color: #feb729;
+    cursor: pointer;
+    margin: 1rem;
+    
+    }
+    
+    
+    
+  .prayer{
+       
+    border: 5px solid #feb729;
+    border-color: #feb729;
+    color: white;
+    font-family: Montserrat-Light;
+    font-weight: 50;
+    background-color: transparent;
+    font-size: 26px;
+    font-weight: 700;
+    border-radius: 40px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+  
+    cursor: pointer;
+    margin: 1rem;
+
+    }
+    .loca{
+      text-decoration: none;
+      color: white;
+    }
+
+
+ .feather-navigation{
+    margin-bottom: -2px;
+ }
+
+
+ @media only screen and (max-width:1500px){
+  .name{
+    font-family:Montserrat-Light;
+    font-size:30px;
+    font-weight: 100;
+    margin-top: -10px;
+  }
+  .title{
+   margin-bottom: 20px;
+    font-size: 35px;
+ 
+
+  }
+  .content{
+    position: relative;
+    padding-top: 40px;
+    height: 190px;
+    padding-left: 40px;
+   
+  }
+  .buttoncontent{
+    margin-top: 10px;
+  margin-left: -20px;
+
+  }
+  .feather-navigation{
+    margin-bottom: -4px;
+ }
+ 
+ 
+  .location{
+  
+    width: 42%;
+    font-size: 20px;
+    
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.8rem;
+    padding-bottom: 1rem;
+ 
+    margin: 1rem;
+    
+    }
+    .bg{
+      top: 0px;
+    }
+    
+    
+  .prayer{
+       
+    border: 5px solid #feb729;
+   width: 45%;
+   
+    
+    font-size: 20px;
+  
+   
+    padding-left: 0rem;
+    padding-right: 0rem;
+    padding-top: .7rem;
+    padding-bottom: .7rem;
+  
+
+    margin: 0rem;
+
+    }
+@media only screen and (max-width:700px){
+  .banner{
+    height: auto;
+  }
+      .name{
+        font-family:Montserrat-Light;
+        font-size:20px;
+        font-weight: 200;
+        margin-top: -10px;
+        
+      }
+      .title{
+       margin-bottom: 20px;
+        font-size: 30px;
+     
+    
+      }
+      .content{
+        position: relative;
+        padding-top: 0px;
+        padding-bottom: 10px;
+        height: 190px;
+        padding-left: 30px;
+        margin-top: -40px;
+       
+      }
+      .buttoncontent{
+        margin-top: 10px;
+      margin-left: -20px;
+    
+      }
+      .feather-navigation{
+        margin-bottom: -4px;
+     }
+     
+     
+      .location{
+      
+        width: 42%;
+        font-size: 15px;
+      
+        padding-left: 0rem;
+        padding-right: 0rem;
+        padding-top: .5rem;
+        padding-bottom:.8rem;
+     
+        margin: 1rem;
+        
+        }
+        
+        
+        
+      .prayer{
+           
+        border: 5px solid #feb729;
+       width: 45%;
+       
+        
+        font-size: 14px;
+      
+       
+        padding-left: 0rem;
+        padding-right: 0rem;
+        padding-top: .6rem;
+        padding-bottom: .6rem;
+      
+    
+        margin: 0rem;
+    
+        }
+        .bg{
+          top: 0px;
+        }
+    
+    
+    
+    
+    
+     }
+
+
+
+
+
+ }

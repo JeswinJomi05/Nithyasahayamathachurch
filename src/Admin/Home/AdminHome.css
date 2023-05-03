@@ -1,0 +1,33 @@
+.AdminHome{
+   
+    background-color: black;
+    
+}
+.AdminAddbutton{
+    position: fixed;
+    background-color: #FEB729;
+    float: right;
+    margin-right: 10px;
+    text-align: center;
+    font-size: 60px;
+    width: 75px;
+    height: 75px;
+    font-family: Montserrat-Regular;
+   
+    margin-top: 600px;
+    border: none;
+    border-radius: 40px; 
+   
+    
+}
+.AdminBloc{
+    background-color: black;
+    height: 100px;
+}
+.AdminHome ::marker{
+   display: none;
+}
+.FTA{
+    background-color: black;
+}
+

@@ -1,0 +1,54 @@
+.image{
+    margin-top: 60px;
+    margin-left: 100px;
+   
+    background-image: url('../../assets/images/cover.jpg');
+    background-size: cover;
+    height: 600px;
+    position: absolute;
+    width:75%;
+
+    border-radius: 25px;
+}
+.sideelement{
+    margin-top: 90px;
+    margin-left: 140px;
+  
+    background-color: #00275E;
+    height: 600px;
+    width:75%;
+    position: absolute;
+
+    border-radius: 25px;
+}
+.aboutimage{
+   
+    position: relative;
+
+}
+
+@media only screen and (max-width:700px){
+
+    .image{
+        margin-top: 0px;
+        margin-left: 20px;
+        
+      width: 85%;
+        height: 250px;
+    }
+    .sideelement{
+        margin-top: 20px;
+        margin-left: 40px;
+    
+        width: 85%;
+        height: 250px;
+
+
+    }
+    .aboutimage{
+        align-items: center;
+        position: relative;
+    
+    }
+
+}

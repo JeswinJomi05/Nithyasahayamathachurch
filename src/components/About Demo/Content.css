@@ -1,0 +1,50 @@
+.btn{
+  
+    color: white;
+    font-family: Montserrat-Light;
+    font-weight: 100;
+    outline: none;
+    border: none;
+    width: 80%;
+    font-size: 26px;
+    font-weight: 700;
+    border-radius: 20px;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    padding-top: 0.8rem;
+    padding-bottom: 0.8rem;
+    background-color: #6098ab;
+    cursor: pointer;
+    margin: 1rem;
+}
+
+.buttonlearn{
+    margin-top: 72px;
+}
+.aboutcontent{
+    font-family: Montserrat-Light;
+    color: white;
+    margin-top:20px;
+    margin-right:100px;
+}
+
+@media only screen and (max-width:700px){
+    .aboutcontent{
+        font-family: Montserrat-Light;
+        color: white;
+        padding-top:300px;
+        margin-right:20px;
+        padding-left: 20px;
+        font-size: 20px;
+    
+    }
+    .buttonlearn{
+        margin-top: 0px;
+
+        margin-right: 0px;
+    }
+    .btn{
+        width: 90%;
+    }
+    
+}

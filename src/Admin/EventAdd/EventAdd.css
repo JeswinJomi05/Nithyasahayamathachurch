@@ -1,0 +1,69 @@
+.EventAdd{
+    color: white;
+    font-family: 'Montserrat-Bold';
+    font-size: 40px;
+    padding-top: 90px;
+    padding-left: 90px;
+}
+.eventinput{
+   
+    height: 30px;
+    padding-left: 15px;
+    
+}
+.eventlabel{
+    font-family: 'Montserrat-Regular';
+    font-size: 30px;
+    margin-top: 5px;
+    color: white;
+    
+}
+.nameinput{
+  
+    width: 50%;
+   
+}
+.dateinput{
+  
+    
+    width: 25%;
+    padding-right: 5px;
+   
+}
+
+::-webkit-calendar-picker-indicator {
+    background-color: white; 
+    scale: 2;
+}
+
+.desinput{
+    margin-top: 10px;
+    padding-top: 10px;
+    height: 50px;
+    width: 50%;
+}
+.fileinput{
+    margin-top: 10px;
+    font-family: 'Montserrat-Light';
+    font-size: 20px;
+    height: 50px;
+}
+::-webkit-file-upload-button {
+    border-radius: 10px;
+    padding: 10px;
+    margin-right: 10px;
+    border: none;
+    background-color: #6098AB;
+  }
+.eventsubmit{
+    font-family: 'Montserrat-Bold';
+    margin-top: 25px;
+    cursor: pointer;
+    font-size: 30px;
+    border: none;
+    background: #FEB729;
+    margin-bottom: 50px;
+    color: #fff;
+    border-radius: 10px;
+    padding: 10px 20px;
+  }

@@ -1,0 +1,25 @@
+.slider{
+    display: flex;
+   
+
+    height: 400px;
+}
+.slide-container button{
+   visibility: hidden;
+}
+.slideimages{
+   height: 400px;
+}
+@media only screen and (max-width:700px){
+   
+   
+   .slideimages{
+      height: 200px;
+   }
+   .slider{
+      
+     
+  
+      height: 200px;
+  }
+}
