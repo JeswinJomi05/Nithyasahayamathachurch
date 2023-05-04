@@ -4,7 +4,7 @@ import {Divider } from 'antd'
 function ContentList() {
   return (
     <div className='contentlist'>
-        <h1 className='elementmain'>654+ <br/> Families</h1>
+        <h1 className='elementmain'>100+ <br/> Families</h1>
         <Divider className='elementdiv' style={{borderColor:"#feb729"  ,border:" 5px solid #feb729",borderRadius:"75px" }} type='vertical'></Divider>
         <h1 className='elementmain'>Parish <br/> Council</h1>
         <Divider className='elementdiv' style={{borderColor:"#feb729"  ,border:" 5px solid #feb729",borderRadius:"75px" }} type='vertical'></Divider>

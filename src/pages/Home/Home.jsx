@@ -1,4 +1,4 @@
-import React, { forwardRef, useRef } from 'react'
+import React, { forwardRef } from 'react'
 import Banner from '../../components/Banner/Banner.jsx'
 import ContentList from '../../components/Content List/ContentList.jsx'
 import AboutDemo from '../../components/About Demo/AboutDemo.jsx'

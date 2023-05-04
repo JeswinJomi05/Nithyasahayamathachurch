@@ -1,11 +1,10 @@
 import './LatestEvents.css'
 import Event from '../../pages/Events/Event' 
 import React,{useState, useEffect} from 'react'
-import { Firebase,storage } from "../../firebase/config.js"
+import { Firebase } from "../../firebase/config.js"
 import 'firebase/compat/firestore';
 import Loader from '../Loader/Loader';
-import {Link,Route, Routes} from 'react-router-dom'
-import { CustomLink } from '../../hooks/CustomLink';
+
 
 function LatestEvents() {
 
@@ -40,6 +39,11 @@ function LatestEvents() {
     <Loader/>
   </div>
   ) 
+ }if(Eventer[0] == null){
+  return <h1>Something went wrong</h1>
+ }
+ if(Eventer[1] == null){
+  return  <Event event={Eventer[0]}/>
  }
   return (
     <>

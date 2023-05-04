@@ -2,9 +2,9 @@ import React,{useState,useEffect} from 'react';
 import { Slide } from 'react-slideshow-image';
 import 'react-slideshow-image/dist/styles.css'
 import './Slide.css'
-import { Firebase,storage } from "../../../../firebase/config.js";
+import { storage } from "../../../../firebase/config.js";
 import 'firebase/compat/firestore';
-import {ref, uploadBytes,listAll,getDownloadURL} from 'firebase/storage'
+import {ref,listAll,getDownloadURL} from 'firebase/storage'
 import Loader from '../../../../components/Loader/Loader'
 
 

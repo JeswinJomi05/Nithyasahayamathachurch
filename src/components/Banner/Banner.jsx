@@ -1,6 +1,6 @@
 import React, { forwardRef } from 'react'
 import './Banner.css'
-import cover from '../../assets/images/cover.jpg'
+
 import { navigationbtn } from '../../assets/icons/icons'
 
 function Banner({text},ref) {
@@ -10,7 +10,7 @@ function Banner({text},ref) {
  return (
     <div class="banner">
            
-      <img class="bg" src={cover} alt="ffg"/>
+      <img class="bg" src={'https://firebasestorage.googleapis.com/v0/b/nithyasahayamatha-church.appspot.com/o/About%2Fcover.jpg?alt=media&token=1caddb8d-38ed-4c01-bfe1-5b68ba2588f2'} alt="ffg"/>
         <div className='gradito'></div>
         <div class="content">
           <div className="text">

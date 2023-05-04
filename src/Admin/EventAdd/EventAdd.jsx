@@ -2,13 +2,12 @@ import React,{useState} from 'react'
 import './EventAdd.css'
 import { Firebase,storage } from "../../firebase/config.js"
 import 'firebase/compat/firestore';
-import AdminHome from '../Home/AdminHome'
-import {ref, uploadBytes,listAll,getDownloadURL} from 'firebase/storage'
+import { uploadBytes} from 'firebase/storage'
 function EventAdd() {
   const [name, setName] = useState("");
   const [date, setDate] = useState(null);
   const [description, setDescription] = useState("");
-  const [file, setFile] = useState("");
+
   const [uploadImg,setuploadImg]=useState();
   const [youtubelink,setyoutubelink]=useState(null);
 
@@ -38,9 +37,7 @@ function EventAdd() {
     
    
   }
-  function handleUpload(){
-   
-  }
+ 
   return (
     <div className='EventAdd'>
       <h1>Add Event</h1>

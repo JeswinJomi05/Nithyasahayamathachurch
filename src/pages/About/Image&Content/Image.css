@@ -2,7 +2,7 @@
     margin-top: 10px;
     margin-left: 100px;
    
-    background-image: url('../../../assets/images/ParishBig.jpg');
+    background-image: url('https://firebasestorage.googleapis.com/v0/b/nithyasahayamatha-church.appspot.com/o/About%2FParishBig.jpg?alt=media&token=d2c6bfee-e1ec-429a-adcc-1e2c6c064794');
     float: right;
     background-size: cover;
     height: 600px;
@@ -31,7 +31,7 @@
 @media only screen and (max-width:700px){
 
     .imageparish{
-        background-image: url('../../../assets/images/Parish.jpg');
+        background-image: url('https://firebasestorage.googleapis.com/v0/b/nithyasahayamatha-church.appspot.com/o/About%2FParish.jpg?alt=media&token=d16c6cb4-31cb-4570-aeaf-1caa245dbd0c');
         margin-top: 0px;
         margin-left: 20px;
         

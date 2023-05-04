@@ -4,6 +4,7 @@ import { useLocation } from "react-router-dom";
 import './EventIn.css'
 
 import SlideShow from './Slide/Slide.jsx';
+import VideoLink from './VideoLink/VideoLink';
 
 
 function EventIn(props) {
@@ -18,7 +19,7 @@ function EventIn(props) {
   <div className='eventIn'>
     <div className="leftevent">
     <div className="slideclass"><SlideShow name={data.name}/></div>
-    <a href={data.videolink} target='_blank'><h1 className='youtubeevent'>Watch on Youtube</h1>   </a>
+    <VideoLink props={data.videolink} />
 
      </div>
 

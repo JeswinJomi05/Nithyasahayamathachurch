@@ -3,7 +3,7 @@ import './AdminHome.css'
 import { CustomLink } from '../../hooks/CustomLink'
 import { Link } from 'react-router-dom'
 import AdminEvent from '../AdminEvent/AdminEvent'
-import { Firebase,storage } from "../../firebase/config.js"
+import { Firebase} from "../../firebase/config.js"
 import 'firebase/compat/firestore';
 import Loader from '../../components/Loader/Loader'
 
@@ -33,7 +33,19 @@ function AdminHome() {
 
  
  if(loading){
-  return <Loader/>
+  return (
+  <>
+  <Loader/>
+  <div className='FTA'>
+      <Link>
+         <CustomLink to="/eventadd">
+          <button className='AdminAddbutton'  >+</button>
+        </CustomLink>
+       </Link>
+</div>
+  </>
+  
+  )
  }
   
   return (
